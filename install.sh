@@ -68,6 +68,19 @@ else
   warn "requiere oh-my-zsh y powerlevel10k instalados"
 fi
 
+# powerlevel10k no viene en ningún paquete: va clonado dentro de oh-my-zsh.
+# Sin él, zsh avisa "theme 'powerlevel10k/powerlevel10k' not found".
+OMZ="${ZSH:-$HOME/.oh-my-zsh}"
+P10K="${ZSH_CUSTOM:-$OMZ/custom}/themes/powerlevel10k"
+if [ ! -d "$OMZ" ]; then
+  warn "oh-my-zsh no está en $OMZ: instálalo y vuelve a ejecutar esto para el tema p10k"
+elif [ -d "$P10K" ]; then
+  info "powerlevel10k ya está en $P10K"
+else
+  run git clone --depth=1 https://github.com/romkatv/powerlevel10k.git "$P10K"
+  info "powerlevel10k clonado en $P10K"
+fi
+
 # ─── Kitty (copia: HyDE regenera hyde.conf y theme.conf) ──────────────────────
 
 step "Kitty"
