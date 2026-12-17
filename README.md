@@ -54,9 +54,9 @@ Requiere oh-my-zsh y powerlevel10k instalados.
 Estos dotfiles son la parte **portable** (sirven en cualquier distro). Lo atado
 a esta máquina vive aparte:
 
-- **`dotfiles`** — escritorio: Hyprland, Waybar, dunst, rofi, SDDM, scripts de HyDE
-- **`system-config`** — paquetes, arranque, `/etc`, servicios
-- **`arch-vault`** — volcado bruto privado, del que se van migrando cosas a los otros tres
+- **[`dotfiles`](https://github.com/ShadeC0der/dotfiles)** — escritorio: Hyprland, Waybar, dunst, rofi, SDDM, scripts de HyDE
+- **[`system-config`](https://github.com/ShadeC0der/system-config)** — paquetes, arranque, `/etc`, servicios; su `bootstrap.sh` reinstala todo
+- **[`Vaults-Obsidian`](https://github.com/ShadeC0der/Vaults-Obsidian)** (privado) — notas de Obsidian + memoria de Claude Code
 
 ## Créditos
 
