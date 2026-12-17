@@ -27,3 +27,9 @@ if [[ ${HYDE_ZSH_NO_PLUGINS} != "1" ]]; then
         "sudo"
     )
 fi
+
+#  Powerlevel10k
+# El .zshrc de HyDE no carga .p10k.zsh: sin esto, en una instalación nueva p10k
+# no encuentra config, lanza el asistente y pisa la nuestra. Se carga aquí
+# (antes que oh-my-zsh); p10k admite que la config vaya antes que el tema.
+[[ -r "${ZDOTDIR:-$HOME/.config/zsh}/.p10k.zsh" ]] && source "${ZDOTDIR:-$HOME/.config/zsh}/.p10k.zsh"
